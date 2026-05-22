@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+env/
+
+# OS junk
+.DS_Store
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Ignore data
+data/
+
+# Ignore logs
+logs/

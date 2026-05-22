@@ -1,0 +1,17 @@
+# Data processing
+numpy
+pandas
+pandas-ta
+scipy
+
+# DRL
+torch
+stable-baselines3
+gymnasium
+
+# Logging
+tensorboard
+
+# Data fetching
+requests
+python-dotenv
